@@ -173,18 +173,18 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   largeValue: {
-    fontSize: 64,
-    fontWeight: '800',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 56,                    // text-5xl (3.5rem)
+    fontWeight: '700',               // font-bold
     letterSpacing: -2,
-    lineHeight: 66,
-    fontFamily: 'SpaceGrotesk-Bold',
+    lineHeight: 60,
   },
   subtitle: {
-    fontSize: 14,
-    fontWeight: '700',
-    letterSpacing: 1.8,
+    fontFamily: 'Inter_500Medium',      // font-medium (label font = Inter)
+    fontSize: 11,
+    fontWeight: '500',
+    letterSpacing: 2.0,
     marginTop: 6,
-    fontFamily: 'SpaceGrotesk-Bold',
   },
   waterInfo: {
     flexDirection: 'row',
@@ -193,8 +193,8 @@ const styles = StyleSheet.create({
     marginTop: 14,
   },
   waterText: {
-    fontSize: 22,
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk-Bold',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 20,                    // text-xl
+    fontWeight: '700',               // font-bold
   },
 });

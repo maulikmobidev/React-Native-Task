@@ -192,9 +192,9 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   title: {
-    fontSize: 18,
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk-Bold',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 18,                    // text-lg
+    fontWeight: '700',               // font-bold
   },
   footer: {
     gap: 8,
@@ -205,13 +205,13 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   labelText: {
-    fontSize: 12,
-    fontWeight: '600',
+    fontSize: 12,        // text-sm (label)
+    fontWeight: '400',   // normal weight (text-outline in HTML has no font-weight)
   },
   drawValue: {
-    fontSize: 13,
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk-Bold',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline font-bold
+    fontSize: 14,                    // text-sm
+    fontWeight: '700',               // font-bold
   },
   progressBg: {
     height: 6,

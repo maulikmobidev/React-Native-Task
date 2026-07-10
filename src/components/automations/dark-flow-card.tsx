@@ -156,19 +156,20 @@ const styles = StyleSheet.create({
     marginTop: 16, // Pushes the bubble down slightly to align with text
   },
   title: {
-    fontSize: 28, // Enlarged and bold title
-    fontWeight: '800',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline font-bold
+    fontSize: 28,                    // text-3xl
+    fontWeight: '700',               // font-bold
     color: '#FFFFFF',
-    letterSpacing: -0.5,
+    letterSpacing: -0.5,             // tracking-tight
     lineHeight: 32,
-    fontFamily: 'SpaceGrotesk-Bold',
     marginBottom: 6,
   },
   description: {
+    fontFamily: 'Inter_400Regular',  // font-body (Inter)
     fontSize: 15,
-    color: '#CBD5E1', // High contrast, legible mockup matching color
+    fontWeight: '400',             // normal weight
+    color: '#CBD5E1',
     lineHeight: 22,
-    fontWeight: '500',
   },
   flexSpacer: {
     flex: 1,

@@ -1,10 +1,9 @@
-import React from 'react';
-import { View, StyleSheet } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 
+import { Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 import { ThemedText } from '../themed-text';
-import { Spacing } from '@/constants/theme';
 
 export function MetricStatusRow() {
   const theme = useTheme();
@@ -55,9 +54,11 @@ const styles = StyleSheet.create({
     gap: 4,
   },
   label: {
-    fontSize: 11,
-    fontWeight: '700',
-    letterSpacing: 1.2,
+    fontFamily: 'Inter_700Bold',        // font-bold (body/label font = Inter)
+    fontSize: 10,                    // text-xs
+    fontWeight: '700',               // font-bold
+    letterSpacing: 0.5,              // tracking-tighter
+    lineHeight: 14,
   },
   valueRow: {
     flexDirection: 'row',
@@ -65,9 +66,9 @@ const styles = StyleSheet.create({
     gap: 4,
   },
   value: {
-    fontSize: 26,
-    fontWeight: '800',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 24,                    // text-2xl
+    fontWeight: '700',               // font-bold
     lineHeight: 30,
-    fontFamily: 'SpaceGrotesk-Bold',
   },
 });

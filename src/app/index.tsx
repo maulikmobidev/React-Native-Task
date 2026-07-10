@@ -193,13 +193,13 @@ const styles = StyleSheet.create({
     paddingHorizontal: Spacing.one,
   },
   sectionTitle: {
-    fontSize: 20,
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk-Bold',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 24,                    // text-2xl
+    fontWeight: '700',               // font-bold
   },
   viewAll: {
-    fontSize: 14,
-    fontWeight: '700',
+    fontSize: 14,        // text-sm
+    fontWeight: '600',   // font-semibold (Inter, no fontFamily override)
   },
   appliancesScrollList: {
     gap: Spacing.three,

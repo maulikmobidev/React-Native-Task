@@ -81,10 +81,10 @@ export default function AutomationsScreen() {
                   <Path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
                 </Svg>
                 <View style={{ flexDirection: 'column', alignItems: 'flex-start' }}>
-                  <ThemedText style={{ fontSize: 18, fontWeight: '800', lineHeight: 18, color: ecoModeActive ? '#006B38' : '#94A3B8' }}>
+                  <ThemedText style={{ fontFamily: 'SpaceGrotesk_700Bold', fontSize: 20, fontWeight: '700', lineHeight: 22, color: ecoModeActive ? '#006B38' : '#94A3B8' }}>
                     -15%
                   </ThemedText>
-                  <ThemedText style={{ fontSize: 13, fontWeight: '800', lineHeight: 13, color: ecoModeActive ? '#006B38' : '#94A3B8' }}>
+                  <ThemedText style={{ fontFamily: 'Inter_700Bold', fontSize: 12, fontWeight: '700', lineHeight: 14, color: ecoModeActive ? '#006B38' : '#94A3B8' }}>
                     kWh
                   </ThemedText>
                 </View>
@@ -195,17 +195,20 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   footerLabel: {
-    fontSize: 13,
-    fontWeight: '600',
+    fontFamily: 'Inter_400Regular',  // font-label text-sm (Inter, normal weight)
+    fontSize: 13,                  // text-sm
+    fontWeight: '400',
   },
   savingText: {
     fontSize: 15,
     fontWeight: '800',
   },
   idleText: {
-    fontSize: 15,
-    fontWeight: '800',
-    letterSpacing: 0.5,
+    fontFamily: 'Inter_700Bold',      // font-bold (label font = Inter)
+    fontSize: 11,                  // text-xs
+    fontWeight: '700',             // font-bold
+    letterSpacing: 1.0,            // tracking-widest
+    textTransform: 'uppercase',
   },
   standardsFooter: {
     flexDirection: 'row',

@@ -155,9 +155,9 @@ export function UsageTrendsChart() {
                 key={`label-${idx}`}
                 x={dayCenter}
                 y={bottomY + 18}
-                fontSize="11"
+                fontSize="10"
                 fontWeight="700"
-                fontFamily="SpaceGrotesk"
+                fontFamily="Inter_700Bold"
                 fill={isToday ? (theme.background === '#F8FAFC' ? '#0F172A' : '#F8FAFC') : '#94A3B8'}
                 textAnchor="middle"
               >
@@ -181,8 +181,8 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 24,
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk',
+    fontWeight: '700',
+    fontFamily: 'SpaceGrotesk_700Bold',
     letterSpacing: -0.5,
     lineHeight: 28,
   },
@@ -193,10 +193,10 @@ const styles = StyleSheet.create({
     width: '100%',
   },
   subtitle: {
-    fontSize: 14,
-    fontWeight: '600',
+    fontSize: 16,
+    fontWeight: '400',
     color: '#64748B',
-    lineHeight: 18,
+    lineHeight: 22,
   },
   legendRow: {
     flexDirection: 'row',
@@ -219,7 +219,7 @@ const styles = StyleSheet.create({
   },
   legendMainText: {
     fontSize: 12,
-    fontWeight: '700',
+    fontWeight: '500',
     lineHeight: 14,
   },
   legendSubText: {

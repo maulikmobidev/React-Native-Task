@@ -13,7 +13,7 @@ export const Colors = {
     background: '#F8FAFC', // Slate background
     backgroundElement: '#F1F5F9', // Light ice blue card background
     backgroundSelected: '#E2E8F0', // Hover/Active gray
-    textSecondary: '#64748B', // Neutral slate gray
+    textSecondary: '#6C7B6C', // Neutral slate gray
     primary: '#006B38', // Dark Forest Green (Stitch button/active states)
     primaryAccent: '#00D166', // Bright Primary Green
     secondary: '#007BFF', // Secondary Blue

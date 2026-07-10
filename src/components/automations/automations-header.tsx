@@ -46,7 +46,7 @@ export function AutomationsHeader() {
       {/* Description */}
       <ThemedText style={[styles.description, { color: descColor }]}>
         The Luminous Engine is currently managing{' '}
-        <ThemedText style={{ color: highlightsColor, fontWeight: '800', fontStyle: 'italic', fontSize: 18 }}>
+        <ThemedText style={{ color: highlightsColor, fontFamily: 'Inter_700Bold', fontWeight: '700', fontStyle: 'italic', fontSize: 18 }}>
           7 active flows
         </ThemedText>{' '}
         to reduce your carbon footprint while maximizing grid efficiency.
@@ -110,18 +110,24 @@ const styles = StyleSheet.create({
     borderRadius: 9999, // fully rounded pill
   },
   badgeText: {
-    fontSize: 12,
-    fontWeight: '800',
+    fontFamily: 'Inter_700Bold',    // font-label font-bold
+    fontSize: 12,                // text-xs
+    fontWeight: '700',           // font-bold
     letterSpacing: 0.5,
   },
   title: {
-    fontSize: 44, // Mockup-enlarged title size
-    fontWeight: '800',
-    letterSpacing: -1.2,
-    lineHeight: 48,
+    // HTML: font-headline text-5xl font-medium tracking-tighter
+    // SpaceGrotesk at medium weight — NOT bold
+    fontFamily: 'SpaceGrotesk_500Medium', // font-headline font-medium
+    fontSize: 44,                      // text-5xl (~3rem)
+    fontWeight: '500',                 // font-medium
+    letterSpacing: -1.5,               // tracking-tighter
+    lineHeight: 46,
   },
   description: {
-    fontSize: 18, // Mockup-enlarged paragraph text size
+    fontFamily: 'Inter_300Light',  // font-body font-light (closest we have is Regular)
+    fontSize: 18,                  // text-lg
+    fontWeight: '300',             // font-light
     lineHeight: 28,
   },
   buttonRow: {

@@ -1,15 +1,14 @@
-import React from 'react';
-import { View, StyleSheet, Pressable } from 'react-native';
-import Animated, { useSharedValue, useAnimatedStyle, withSpring } from 'react-native-reanimated';
-import Svg, { Path, Circle, Rect, Line } from 'react-native-svg';
+import { Pressable, StyleSheet, View } from 'react-native';
+import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
+import Svg, { Circle, Path, Rect } from 'react-native-svg';
 
+import { Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 import { ThemedText } from '../themed-text';
-import { Spacing } from '@/constants/theme';
 
 export function DashboardHeader() {
   const theme = useTheme();
-  
+
   // Notification Bell animation
   const bellScale = useSharedValue(1);
   const animatedBellStyle = useAnimatedStyle(() => {
@@ -71,9 +70,9 @@ const styles = StyleSheet.create({
   },
   brandText: {
     fontSize: 22,
-    fontWeight: '800',
+    fontWeight: '700',
     letterSpacing: -0.4,
-    fontFamily: 'SpaceGrotesk',
+    fontFamily: 'SpaceGrotesk_700Bold',
   },
   bellButton: {
     width: 44,

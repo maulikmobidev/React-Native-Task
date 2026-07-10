@@ -118,16 +118,18 @@ const styles = StyleSheet.create({
     borderRadius: 20, // Smooth rounded corners
   },
   label: {
-    fontSize: 13, // Enlarged and readable labels
+    fontFamily: 'Inter_700Bold',     // font-label font-bold
+    fontSize: 10,                  // text-xs
     fontWeight: '700',
-    letterSpacing: 0.5,
-    lineHeight: 16, // Prevent vertical line overlap on multiline labels
+    letterSpacing: 1.0,            // tracking-widest
+    lineHeight: 14,
+    textTransform: 'uppercase',
   },
   value: {
-    fontSize: 32, // Large, prominent metric numbers
-    fontWeight: '800',
-    letterSpacing: -0.8,
+    fontFamily: 'SpaceGrotesk_500Medium', // font-headline font-medium (NOT bold!)
+    fontSize: 30,                       // text-3xl
+    fontWeight: '500',                  // font-medium
+    letterSpacing: -0.5,
     lineHeight: 36,
-    fontFamily: 'SpaceGrotesk-Bold',
   },
 });

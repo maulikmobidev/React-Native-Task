@@ -141,18 +141,20 @@ const styles = StyleSheet.create({
     borderRadius: 6,
   },
   badgeText: {
-    fontSize: 13,
-    fontWeight: '800',
+    fontSize: 12,           // text-xs
+    fontWeight: '700',      // font-bold
     letterSpacing: 0.2,
+    // Inter (default body font) — no fontFamily override needed
   },
   contentStack: {
     gap: 4,
     width: '100%',
   },
   title: {
-    fontSize: 18,
-    fontWeight: '800',
-    lineHeight: 22,
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 18,                    // text-lg
+    fontWeight: '700',               // font-bold
+    lineHeight: 24,
   },
   valueRow: {
     flexDirection: 'row',
@@ -160,15 +162,15 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   value: {
-    fontSize: 32, // Large Space Grotesk number
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk',
-    lineHeight: 36,
-    letterSpacing: -0.5,
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 24,                    // text-2xl
+    fontWeight: '700',               // font-bold
+    lineHeight: 30,
+    letterSpacing: -0.6,
   },
   unit: {
-    fontSize: 14,
-    fontWeight: '600',
+    fontSize: 14,       // text-sm
+    fontWeight: '400',  // font-label (Inter regular)
   },
   progressBg: {
     height: 4,

@@ -52,7 +52,7 @@ export function SmartTipCard() {
             Smart Optimization Tip
           </ThemedText>
           <ThemedText style={[styles.description, { color: descColor }]}>
-            Your hot water usage peaks between 7 AM and 8 AM. Shifting your dishwasher cycle to 11 PM could save you $14.50/month on off-peak rates.
+            {"Your hot water usage peaks between 7 AM and 8 AM. Shifting your dishwasher cycle to "}<ThemedText style={{ fontWeight: '700' }}>11 PM</ThemedText>{" could save you "}<ThemedText style={{ fontWeight: '700' }}>$14.50/month</ThemedText>{" on off-peak rates."}
           </ThemedText>
         </View>
 
@@ -99,8 +99,8 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 20, // Mockup font size
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk',
+    fontWeight: '700',
+    fontFamily: 'SpaceGrotesk_700Bold',
     textAlign: 'center',
     lineHeight: 24,
   },

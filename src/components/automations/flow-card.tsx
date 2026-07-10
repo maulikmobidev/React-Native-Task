@@ -243,14 +243,16 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   title: {
-    fontSize: 24, // Mockup-matching font sizes
-    fontWeight: '800',
-    letterSpacing: -0.5,
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline font-bold
+    fontSize: 24,                    // text-2xl to text-3xl (24px common ground)
+    fontWeight: '700',               // font-bold
+    letterSpacing: -0.5,             // tracking-tight
     lineHeight: 28,
-    fontFamily: 'SpaceGrotesk',
   },
   description: {
-    fontSize: 16,
+    fontFamily: 'Inter_400Regular',  // font-body (Inter)
+    fontSize: 16,                  // text-lg (on main) / text-sm (on side) — 16px middle ground
+    fontWeight: '400',             // normal weight
     lineHeight: 24,
   },
   flexSpacer: {

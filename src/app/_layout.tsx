@@ -1,49 +1,36 @@
+import { useFonts } from 'expo-font';
 import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
-import { useColorScheme } from 'react-native';
-import { useEffect } from 'react';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-
-import {
-  useFonts,
-  Inter_400Regular,
-  Inter_500Medium,
-  Inter_600SemiBold,
-  Inter_700Bold,
-} from '@expo-google-fonts/inter';
-
-import {
-  SpaceGrotesk_300Light,
-  SpaceGrotesk_400Regular,
-  SpaceGrotesk_500Medium,
-  SpaceGrotesk_600SemiBold,
-  SpaceGrotesk_700Bold,
-} from '@expo-google-fonts/space-grotesk';
+import { useEffect } from 'react';
+import { useColorScheme } from 'react-native';
 
 import AppTabs from '@/components/app-tabs';
 
-// Prevent the splash screen from auto-hiding before asset loading is complete.
 SplashScreen.preventAutoHideAsync();
 
 export default function TabLayout() {
   const colorScheme = useColorScheme();
 
+  // Load local .ttf files from assets/fonts/
+  // Keys MUST match the fontFamily strings used across all components.
   const [loaded, error] = useFonts({
-    // Inter variants
-    'Inter-Regular': Inter_400Regular,
-    'Inter-Medium': Inter_500Medium,
-    'Inter-SemiBold': Inter_600SemiBold,
-    'Inter-Bold': Inter_700Bold,
-    'Inter-ExtraBold': Inter_700Bold, // Inter has no 800; map to Bold
-    // Space Grotesk variants
-    'SpaceGrotesk-Light': SpaceGrotesk_300Light,
-    'SpaceGrotesk-Regular': SpaceGrotesk_400Regular,
-    'SpaceGrotesk-Medium': SpaceGrotesk_500Medium,
-    'SpaceGrotesk-SemiBold': SpaceGrotesk_600SemiBold,
-    'SpaceGrotesk-Bold': SpaceGrotesk_700Bold,
+    SpaceGrotesk_300Light: require('../../assets/fonts/SpaceGrotesk-Light.ttf'),
+    SpaceGrotesk_400Regular: require('../../assets/fonts/SpaceGrotesk-Regular.ttf'),
+    SpaceGrotesk_500Medium: require('../../assets/fonts/SpaceGrotesk-Medium.ttf'),
+    SpaceGrotesk_600SemiBold: require('../../assets/fonts/SpaceGrotesk-SemiBold.ttf'),
+    SpaceGrotesk_700Bold: require('../../assets/fonts/SpaceGrotesk-Bold.ttf'),
+    Inter_300Light: require('../../assets/fonts/Inter-Light.ttf'),
+    Inter_400Regular: require('../../assets/fonts/Inter-Regular.ttf'),
+    Inter_500Medium: require('../../assets/fonts/Inter-Medium.ttf'),
+    Inter_600SemiBold: require('../../assets/fonts/Inter-SemiBold.ttf'),
+    Inter_700Bold: require('../../assets/fonts/Inter-Bold.ttf'),
   });
 
   useEffect(() => {
+    if (error) {
+      console.error('FONT LOADING ERROR:', error);
+    }
     if (loaded || error) {
       SplashScreen.hideAsync();
     }

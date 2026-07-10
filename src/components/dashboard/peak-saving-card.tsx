@@ -59,9 +59,9 @@ const styles = StyleSheet.create({
     alignItems: 'flex-start',
   },
   title: {
-    fontSize: 20,
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk-Bold',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 20,                    // text-xl
+    fontWeight: '700',               // font-bold
   },
   description: {
     fontSize: 14,

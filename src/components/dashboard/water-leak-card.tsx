@@ -62,22 +62,23 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   title: {
-    fontSize: 20,
-    fontWeight: '800',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 18,                    // text-lg
+    fontWeight: '700',               // font-bold
     color: '#FFFFFF',
-    fontFamily: 'SpaceGrotesk-Bold',
   },
   description: {
-    fontSize: 15,
+    fontSize: 14,        // text-sm
+    fontWeight: '400',   // normal (Inter body)
     color: '#FFFFFF',
     opacity: 0.9,
     lineHeight: 22,
   },
   statusText: {
-    fontSize: 26,
-    fontWeight: '800',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 24,                    // text-2xl
+    fontWeight: '700',               // font-bold
     color: '#FFFFFF',
     marginTop: 8,
-    fontFamily: 'SpaceGrotesk-Bold',
   },
 });

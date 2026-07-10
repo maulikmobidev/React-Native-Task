@@ -127,20 +127,20 @@ const styles = StyleSheet.create({
   },
   badgeText: {
     fontSize: 12,
-    fontWeight: '800',
+    fontWeight: '600',
     letterSpacing: 0.5,
   },
   headline: {
-    fontSize: 32, // Large bold title
-    fontWeight: '800',
-    lineHeight: 38,
-    fontFamily: 'SpaceGrotesk',
-    letterSpacing: -0.8,
+    fontSize: 36,
+    fontWeight: '700',
+    lineHeight: 45,
+    fontFamily: 'SpaceGrotesk_700Bold',
+    letterSpacing: -0.9,
   },
   headlineHighlight: {
-    fontSize: 32,
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk',
+    fontSize: 36,
+    fontWeight: '700',
+    fontFamily: 'SpaceGrotesk_700Bold',
   },
   metricsRow: {
     flexDirection: 'row',
@@ -152,12 +152,12 @@ const styles = StyleSheet.create({
   },
   metricLabel: {
     fontSize: 14,
-    fontWeight: '600',
+    fontWeight: '400',
   },
   metricValue: {
     fontSize: 24,
-    fontWeight: '800',
-    fontFamily: 'SpaceGrotesk',
+    fontWeight: '700',
+    fontFamily: 'SpaceGrotesk_700Bold',
     letterSpacing: -0.5,
   },
 });

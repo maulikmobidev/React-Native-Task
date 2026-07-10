@@ -139,8 +139,9 @@ const styles = StyleSheet.create({
     gap: Spacing.three,
   },
   sectionTitle: {
-    fontSize: 20,
-    fontWeight: '800',
+    fontFamily: 'SpaceGrotesk_700Bold', // font-headline
+    fontSize: 24,                    // text-2xl
+    fontWeight: '700',               // font-bold
     paddingHorizontal: Spacing.one,
   },
   consumersList: {

@@ -12,8 +12,6 @@ SplashScreen.preventAutoHideAsync();
 export default function TabLayout() {
   const colorScheme = useColorScheme();
 
-  // Load local .ttf files from assets/fonts/
-  // Keys MUST match the fontFamily strings used across all components.
   const [loaded, error] = useFonts({
     SpaceGrotesk_300Light: require('../../assets/fonts/SpaceGrotesk-Light.ttf'),
     SpaceGrotesk_400Regular: require('../../assets/fonts/SpaceGrotesk-Regular.ttf'),
@@ -28,9 +26,6 @@ export default function TabLayout() {
   });
 
   useEffect(() => {
-    if (error) {
-      console.error('FONT LOADING ERROR:', error);
-    }
     if (loaded || error) {
       SplashScreen.hideAsync();
     }
